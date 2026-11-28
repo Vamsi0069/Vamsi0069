@@ -17,7 +17,7 @@ I'm an **AWS DevOps Engineer with 6+ years of experience** working with cloud in
 
 I enjoy building **reliable, scalable, and automated infrastructure** and continuously improving deployment processes through DevOps practices.
 
-* 💼 **4+ years of experience** in AWS & DevOps
+* 💼 **6+ years of experience** in AWS & DevOps
 * ☁️ Working with **AWS Cloud & Infrastructure**
 * 🔄 Building and automating **CI/CD pipelines**
 * 🐳 Working with **Docker & containerized applications**
