@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Krishna+Vamsy+%F0%9F%91%8B;AWS+DevOps+Engineer+%7C+Cloud+%7C+Automation;Building+Scalable+%26+Reliable+Cloud+Infrastructure;Automating+CI%2FCD+Pipelines+%7C+Docker+%7C+Kubernetes;AWS+%7C+Terraform+%7C+Jenkins+%7C+Linux;Turning+Infrastructure+into+Automation+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+VamsiKrishna+%F0%9F%91%8B;AWS+DevOps+Engineer+%7C+Cloud+%7C+Automation;Building+Scalable+%26+Reliable+Cloud+Infrastructure;Automating+CI%2FCD+Pipelines+%7C+Docker+%7C+Kubernetes;AWS+%7C+Terraform+%7C+Jenkins+%7C+Linux;Turning+Infrastructure+into+Automation+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an **AWS DevOps Engineer with 4+ years of experience** working with cloud infrastructure, CI/CD pipelines, containerization, automation, and deployment workflows.
+I'm an **AWS DevOps Engineer with 6+ years of experience** working with cloud infrastructure, CI/CD pipelines, containerization, automation, and deployment workflows.
 
 I enjoy building **reliable, scalable, and automated infrastructure** and continuously improving deployment processes through DevOps practices.
 
@@ -228,10 +228,10 @@ I'm particularly interested in:
 # 🤝 Let's Connect
 
 <p align="left">
-<a href="https://www.linkedin.com/in/venkatakrishnavamsygundu/" target="_blank">
+<a href="https://www.linkedin.com/in/vamsikrishna-vankadari-484a1933a" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://github.com/KrishnaVamsy99" target="_blank">
+<a href="https://github.com/Vamsi0069" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
